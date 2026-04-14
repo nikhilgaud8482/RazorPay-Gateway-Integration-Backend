@@ -1,0 +1,26 @@
+# Build folders
+bin/
+obj/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+
+# Logs
+*.log
+
+# Environment files (IMPORTANT - contains secrets)
+appsettings.json
+appsettings.Development.json
+
+# Publish folder
+publish/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Optional (if any temp files)
+*.tmp
+*.cache
